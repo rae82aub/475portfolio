@@ -1,0 +1,426 @@
+
+<div class="sb-explorer">
+
+    <div class="sb-header">
+        <div>
+            <span class="sb-eyebrow">
+                EECE 475 / SYSTEM INTEGRATION
+            </span>
+
+            <h3>Inside a smart building.</h3>
+
+            <p>
+                Select a system to discover how it
+                contributes to building operation.
+            </p>
+        </div>
+
+        <span class="sb-tag">Interactive model</span>
+    </div>
+
+    <div class="sb-layout">
+
+        <!-- ARCHITECTURAL BUILDING MODEL -->
+
+        <div class="sb-canvas">
+
+            <svg id="sb-building"
+                viewBox="0 0 560 570"
+                role="img"
+                aria-label="Conceptual smart building cutaway">
+
+                <defs>
+
+                    <pattern id="sb-grid"
+                        width="20" height="20"
+                        patternUnits="userSpaceOnUse">
+
+                        <path d="M20 0 H0 V20"
+                            fill="none"
+                            stroke="#ded5cf"
+                            stroke-width=".6"/>
+
+                    </pattern>
+
+                    <linearGradient id="sb-wall"
+                        x1="0" y1="0" x2="1" y2="1">
+
+                        <stop offset="0%" stop-color="#fffaf5"/>
+                        <stop offset="100%" stop-color="#e6dbd2"/>
+
+                    </linearGradient>
+
+                </defs>
+
+                <rect width="560" height="570"
+                    fill="url(#sb-grid)"/>
+
+                <ellipse cx="260" cy="530"
+                    rx="220" ry="25"
+                    fill="#d4c8c1" opacity=".6"/>
+
+                <!-- FLOOR STRUCTURE -->
+
+                <g id="sb-floors"></g>
+
+                <!-- ROOF -->
+
+                <polygon
+                    points="60,125 375,125 480,65 165,65"
+                    fill="#e5d9ce"
+                    stroke="#aa9790"/>
+
+                <!-- SOLAR PANELS -->
+
+                <g class="sb-zone"
+                    data-zone="solar"
+                    tabindex="0" role="button"
+                    aria-label="Explore photovoltaic systems">
+
+                    <g id="sb-solar-panels"></g>
+
+                    <circle class="sb-hotspot"
+                        cx="270" cy="65" r="15"/>
+
+                    <text class="sb-hotspot-number"
+                        x="270" y="70">01</text>
+
+                </g>
+
+                <!-- HVAC -->
+
+                <g class="sb-zone"
+                    data-zone="hvac"
+                    tabindex="0" role="button"
+                    aria-label="Explore HVAC">
+
+                    <rect class="sb-equipment"
+                        x="85" y="143"
+                        width="105" height="48"
+                        rx="4" fill="#a9bec5"/>
+
+                    <circle cx="110" cy="167"
+                        r="17" fill="#d5e0e3"
+                        stroke="#657984"/>
+
+                    <g class="sb-fan">
+                        <path d="M110 151 L115 164 L126 167
+                                 L113 172 L110 183
+                                 L105 170 L94 167
+                                 L107 162 Z"
+                            fill="#657984"/>
+                    </g>
+
+                    <path d="M190 153 H210 V135 H300"
+                        stroke="#a0b2b8"
+                        stroke-width="12" fill="none"/>
+
+                    <circle class="sb-hotspot"
+                        cx="135" cy="194" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="135" y="199">02</text>
+
+                </g>
+
+                <!-- LIGHTING -->
+
+                <g class="sb-zone"
+                    data-zone="lighting"
+                    tabindex="0" role="button"
+                    aria-label="Explore lighting systems">
+
+                    <polygon
+                        points="250,145 340,145 355,190 235,190"
+                        fill="#f5d389" opacity=".45"/>
+
+                    <rect class="sb-equipment"
+                        x="250" y="140"
+                        width="90" height="8"
+                        rx="3" fill="#dcb775"/>
+
+                    <rect x="255" y="184"
+                        width="80" height="9"
+                        fill="#a28b91"/>
+
+                    <path d="M262 193 V211 M328 193 V211"
+                        stroke="#76666b" stroke-width="4"/>
+
+                    <circle class="sb-hotspot"
+                        cx="295" cy="194" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="295" y="199">03</text>
+
+                </g>
+
+                <!-- BMS CONTROL ROOM -->
+
+                <g class="sb-zone"
+                    data-zone="bms"
+                    tabindex="0" role="button"
+                    aria-label="Explore building automation">
+
+                    <rect class="sb-equipment"
+                        x="85" y="245"
+                        width="48" height="34"
+                        rx="3" fill="#40545e"/>
+
+                    <rect class="sb-equipment"
+                        x="141" y="245"
+                        width="48" height="34"
+                        rx="3" fill="#40545e"/>
+
+                    <path d="M91 268 L101 257 L110 263
+                             L126 251
+                             M147 268 L157 257 L166 263
+                             L182 251"
+                        stroke="#8ac9b5"
+                        stroke-width="2" fill="none"/>
+
+                    <rect x="80" y="285"
+                        width="115" height="9"
+                        fill="#99828c"/>
+
+                    <path d="M87 294 V310 M188 294 V310"
+                        stroke="#76666b" stroke-width="4"/>
+
+                    <circle class="sb-hotspot"
+                        cx="135" cy="294" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="135" y="299">04</text>
+
+                </g>
+
+                <!-- FIRE AND GAS -->
+
+                <g class="sb-zone"
+                    data-zone="fire"
+                    tabindex="0" role="button"
+                    aria-label="Explore fire and gas protection">
+
+                    <g id="sb-fire-cylinders"></g>
+
+                    <circle cx="300" cy="235"
+                        r="6" fill="#b65c64"/>
+
+                    <circle class="sb-hotspot"
+                        cx="295" cy="294" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="295" y="299">05</text>
+
+                </g>
+
+                <!-- DISTRIBUTION BOARDS -->
+
+                <g class="sb-zone"
+                    data-zone="mdb"
+                    tabindex="0" role="button"
+                    aria-label="Explore electrical distribution">
+
+                    <g id="sb-electrical-panels"></g>
+
+                    <circle class="sb-hotspot"
+                        cx="135" cy="394" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="135" y="399">06</text>
+
+                </g>
+
+                <!-- UPS BATTERY RACK -->
+
+                <g class="sb-zone"
+                    data-zone="ups"
+                    tabindex="0" role="button"
+                    aria-label="Explore battery storage">
+
+                    <rect x="250" y="337"
+                        width="90" height="65"
+                        fill="none" stroke="#626871"
+                        stroke-width="3"/>
+
+                    <g id="sb-battery-rack"></g>
+
+                    <circle class="sb-hotspot"
+                        cx="295" cy="394" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="295" y="399">07</text>
+
+                </g>
+
+                <!-- GENERATOR -->
+
+                <g class="sb-zone"
+                    data-zone="generator"
+                    tabindex="0" role="button"
+                    aria-label="Explore standby generator">
+
+                    <rect x="80" y="485"
+                        width="125" height="8"
+                        fill="#686b70"/>
+
+                    <rect class="sb-equipment"
+                        x="85" y="443"
+                        width="85" height="42"
+                        rx="4" fill="#82988c"/>
+
+                    <rect x="170" y="450"
+                        width="32" height="35"
+                        rx="3" fill="#9aa5a7"/>
+
+                    <path d="M95 450 V476
+                             M108 450 V476
+                             M121 450 V476
+                             M134 450 V476
+                             M147 450 V476"
+                        stroke="#556f62"
+                        stroke-width="3"/>
+
+                    <circle class="sb-hotspot"
+                        cx="135" cy="494" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="135" y="499">08</text>
+
+                </g>
+
+                <!-- WATER PUMP -->
+
+                <g class="sb-zone"
+                    data-zone="pump"
+                    tabindex="0" role="button"
+                    aria-label="Explore water pumping systems">
+
+                    <path d="M245 463 V432 H345 V462"
+                        stroke="#88a8b5"
+                        stroke-width="10" fill="none"/>
+
+                    <circle class="sb-equipment"
+                        cx="278" cy="463" r="23"
+                        fill="#769aa9"
+                        stroke="#587482"/>
+
+                    <circle cx="278" cy="463"
+                        r="9" fill="#bacdd2"/>
+
+                    <rect x="301" y="449"
+                        width="43" height="28"
+                        rx="3" fill="#8fa2a5"/>
+
+                    <circle class="sb-hotspot"
+                        cx="295" cy="494" r="14"/>
+
+                    <text class="sb-hotspot-number"
+                        x="295" y="499">09</text>
+
+                </g>
+
+                <!-- VERTICAL SERVICE ROUTE -->
+
+                <path class="sb-service-line"
+                    d="M385 120 V495"/>
+
+                <!-- FLOOR LABELS -->
+
+                <g class="sb-floor-labels">
+
+                    <text x="420" y="105">ROOFTOP</text>
+
+                    <text x="420" y="175">
+                        OCCUPIED FLOOR
+                    </text>
+
+                    <text x="420" y="275">
+                        CONTROL FLOOR
+                    </text>
+
+                    <text x="420" y="375">
+                        ELECTRICAL FLOOR
+                    </text>
+
+                    <text x="420" y="475">
+                        BASEMENT
+                    </text>
+
+                </g>
+
+            </svg>
+
+            <div class="sb-canvas-caption">
+                <span>Conceptual building section</span>
+                <span>09 explorable systems</span>
+            </div>
+
+        </div>
+
+
+        <!-- INFORMATION PANEL -->
+
+        <div class="sb-information">
+
+            <span id="sb-system-number"
+                class="sb-eyebrow">
+                SYSTEM 01 / ROOFTOP
+            </span>
+
+            <h3 id="sb-system-title">
+                Photovoltaic Systems
+            </h3>
+
+            <img id="sb-system-image"
+                src="assets/cinemacity/7974.jpg"
+                alt="Related equipment from the site visit">
+
+            <p id="sb-image-caption"
+                class="sb-photo-caption">
+                Original site-visit photograph
+            </p>
+
+            <h4>How it works</h4>
+
+            <p id="sb-system-description"></p>
+
+            <h4>Why it matters</h4>
+
+            <p id="sb-system-importance"></p>
+
+            <h4>Connection to EECE 475</h4>
+
+            <div id="sb-concepts"
+                class="sb-concepts"></div>
+
+            <a id="sb-explore-link"
+                href="cinemacity.html"
+                class="sb-explore-link">
+                Explore the real installation →
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- SYSTEM SELECTION TOOLBAR -->
+
+    <div class="sb-toolbar"
+        id="sb-toolbar"></div>
+
+    <div class="sb-bottom">
+
+        <button id="sb-previous">
+            ← Previous system
+        </button>
+
+        <span id="sb-progress">01 / 09</span>
+
+        <button id="sb-next">
+            Next system →
+        </button>
+
+    </div>
+
+</div>

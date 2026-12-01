@@ -1,0 +1,837 @@
+
+/* ==========================================
+   BUILDING MANAGEMENT SYSTEM DASHBOARD
+   ========================================== */
+
+.bms-dashboard {
+    --bms-bg: #17191f;
+    --bms-panel: #22252d;
+    --bms-border: #363943;
+    --bms-white: #f4f3f6;
+    --bms-muted: #a8abb8;
+    --bms-accent: #dda5b9;
+    --bms-green: #78c4a2;
+    --bms-amber: #e9bf79;
+    --bms-red: #f17a7a;
+
+    background: var(--bms-bg);
+    color: var(--bms-white);
+    border: 1px solid #343741;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 25px 70px rgba(25, 18, 23, .18);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bms-dashboard * {
+    box-sizing: border-box;
+}
+
+.bms-dashboard h3,
+.bms-dashboard h4,
+.bms-dashboard p {
+    color: var(--bms-white);
+}
+
+.bms-dashboard button {
+    font-family: inherit;
+    cursor: pointer;
+    transition: background .2s, border-color .2s,
+                transform .2s;
+}
+
+.bms-dashboard button:hover {
+    filter: brightness(1.12);
+}
+
+.bms-dashboard button:focus-visible,
+.bms-dashboard input:focus-visible {
+    outline: 2px solid var(--bms-accent);
+    outline-offset: 4px;
+}
+
+.bms-dashboard [hidden] {
+    display: none !important;
+}
+
+
+/* HEADER */
+
+.bms-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--bms-border);
+}
+
+.bms-header h3 {
+    font-family: inherit;
+    font-size: clamp(20px, 3vw, 29px);
+    letter-spacing: -.7px;
+    margin: 10px 0 7px;
+}
+
+.bms-header p {
+    font-size: 12px;
+    margin: 0;
+    color: var(--bms-muted);
+}
+
+.bms-header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.bms-label {
+    display: block;
+    color: var(--bms-accent);
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.bms-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #20382f;
+    border: 1px solid #365d4a;
+    color: var(--bms-green);
+    padding: 9px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.bms-status-dot {
+    width: 7px;
+    height: 7px;
+    background: currentColor;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.bms-status.warning {
+    background: #382f21;
+    color: var(--bms-amber);
+    border-color: #685234;
+}
+
+.bms-status.danger {
+    background: #40262b;
+    color: var(--bms-red);
+    border-color: #784048;
+}
+
+#bms-clock {
+    color: var(--bms-muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* KPI CARDS */
+
+.bms-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.bms-kpi {
+    padding: 20px;
+    background: var(--bms-panel);
+    border: 1px solid var(--bms-border);
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.bms-kpi-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    color: var(--bms-muted);
+    font-size: 11px;
+}
+
+.bms-icon {
+    font-size: 25px;
+    color: var(--bms-accent);
+}
+
+.solar-icon {
+    color: var(--bms-amber);
+}
+
+.blue-icon {
+    color: #9abde8;
+}
+
+.green-icon {
+    color: var(--bms-green);
+}
+
+.bms-value {
+    color: var(--bms-white);
+    font-size: clamp(25px, 3vw, 37px);
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    font-variant-numeric: tabular-nums;
+    margin: 18px 0 12px;
+}
+
+.bms-value small {
+    font-size: 13px;
+    color: var(--bms-muted);
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.bms-muted {
+    color: var(--bms-muted) !important;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.bms-meter {
+    height: 4px;
+    background: #3b3e48;
+    border-radius: 10px;
+    margin: 12px 0;
+    overflow: hidden;
+}
+
+.bms-meter > div {
+    height: 100%;
+    width: 0;
+    background: var(--bms-accent);
+    border-radius: inherit;
+    transition: width .5s ease;
+}
+
+.solar-meter > div {
+    background: var(--bms-amber);
+}
+
+.battery-meter > div {
+    background: var(--bms-green);
+}
+
+
+/* GENERAL PANELS */
+
+.bms-panel {
+    background: var(--bms-panel);
+    border: 1px solid var(--bms-border);
+    padding: 23px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.bms-panel h4 {
+    font-family: inherit;
+    font-size: 19px;
+    letter-spacing: -.3px;
+    margin: 12px 0 20px;
+}
+
+.bms-panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bms-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* POWER DISTRIBUTION DIAGRAM */
+
+.bms-power-diagram {
+    background: radial-gradient(
+        ellipse at center,
+        #292c35,
+        #1b1e25
+    );
+
+    border: 1px solid var(--bms-border);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.bms-power-diagram svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.bms-svg-box {
+    fill: #292d36;
+    stroke: #555967;
+    stroke-width: 1.5;
+    transition: fill .4s, stroke .4s;
+}
+
+.bms-svg-box.online {
+    fill: #25372f;
+    stroke: var(--bms-green);
+}
+
+.bms-svg-box.main-board {
+    fill: #49313f;
+    stroke: var(--bms-accent);
+}
+
+.bms-svg-box.main-board:not(.online) {
+    fill: #292d36;
+    stroke: #555967;
+}
+
+.bms-svg-box.warning {
+    fill: #3e3426;
+    stroke: var(--bms-amber);
+}
+
+.bms-flow {
+    stroke: #50545f;
+    stroke-linecap: round;
+    transition: stroke .4s;
+}
+
+.bms-flow.energized {
+    stroke: var(--bms-green);
+    stroke-dasharray: 8 6;
+    animation: bms-energy-flow 1.3s linear infinite;
+}
+
+@keyframes bms-energy-flow {
+    to {
+        stroke-dashoffset: -28;
+    }
+}
+
+.bms-power-diagram .svg-title {
+    fill: #f0f0f4;
+    font-size: 12px;
+    font-weight: bold;
+    text-anchor: middle;
+}
+
+.bms-power-diagram .svg-status {
+    fill: #b0b7c4;
+    font-size: 10px;
+    letter-spacing: .7px;
+    text-anchor: middle;
+}
+
+.bms-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 17px;
+}
+
+.bms-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--bms-muted);
+    font-size: 10px;
+}
+
+.bms-legend i {
+    width: 18px;
+    height: 3px;
+    display: inline-block;
+}
+
+.legend-green {
+    background: var(--bms-green);
+}
+
+.legend-gray {
+    background: #555967;
+}
+
+.legend-pink {
+    background: var(--bms-accent);
+}
+
+
+/* EQUIPMENT CONTROLS */
+
+.bms-equipment {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--bms-border);
+}
+
+.bms-equipment-icon {
+    background: #34323e;
+    color: var(--bms-accent);
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.bms-equipment-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.bms-equipment-info strong {
+    display: block;
+    font-size: 13px;
+    color: var(--bms-white);
+}
+
+.bms-equipment-info span {
+    display: block;
+    color: var(--bms-muted);
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+.bms-toggle {
+    position: relative;
+    width: 43px;
+    height: 24px;
+    background: #484b56;
+    border: 0;
+    border-radius: 20px;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.bms-toggle span {
+    position: absolute;
+    left: 3px;
+    top: 3px;
+    width: 18px;
+    height: 18px;
+    background: #ffffff;
+    border-radius: 50%;
+    transition: transform .25s;
+}
+
+.bms-toggle.active {
+    background: #438568;
+}
+
+.bms-toggle.active span {
+    transform: translateX(19px);
+}
+
+.bms-temperature-control {
+    background: #1b1e25;
+    padding: 16px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+.bms-temperature-control > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bms-temperature-control label {
+    color: var(--bms-muted);
+    font-size: 11px;
+}
+
+.bms-temperature-control strong {
+    color: var(--bms-accent);
+    font-size: 18px;
+}
+
+.bms-temperature-control input {
+    width: 100%;
+    margin: 18px 0 7px;
+    accent-color: var(--bms-accent);
+}
+
+.bms-range-labels {
+    color: var(--bms-muted);
+    font-size: 10px;
+}
+
+.bms-online {
+    color: var(--bms-green);
+    background: #293c33;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.bms-online.alarm {
+    background: #462b32;
+    color: var(--bms-red);
+}
+
+
+/* ENERGY CHART */
+
+.bms-chart {
+    margin: 20px 0;
+}
+
+.bms-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.bms-chart-grid {
+    fill: none;
+    stroke: #3a3d47;
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+}
+
+.bms-chart-labels {
+    fill: var(--bms-muted);
+    font-size: 10px;
+}
+
+.bms-energy-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.bms-energy-stats > div {
+    background: #1b1e25;
+    border-radius: 7px;
+    padding: 13px;
+}
+
+.bms-energy-stats span {
+    display: block;
+    color: var(--bms-muted);
+    font-size: 10px;
+    line-height: 1.5;
+    margin-bottom: 7px;
+}
+
+.bms-energy-stats strong {
+    color: var(--bms-white);
+    font-size: 17px;
+    font-weight: 500;
+}
+
+
+/* OPERATING SCENARIOS */
+
+.bms-scenario-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.bms-scenario {
+    background: #292c35;
+    border: 1px solid var(--bms-border);
+    border-radius: 8px;
+    color: var(--bms-white);
+    text-align: left;
+    padding: 18px 13px;
+}
+
+.bms-scenario.selected {
+    background: #422e3b;
+    border-color: var(--bms-accent);
+}
+
+.scenario-icon {
+    display: block;
+    color: var(--bms-accent);
+    font-size: 26px;
+    margin-bottom: 13px;
+}
+
+.bms-scenario strong {
+    display: block;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.bms-scenario small {
+    display: block;
+    margin-top: 7px;
+    color: var(--bms-muted);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.bms-scenario-message {
+    background: #1b1e25;
+    border-left: 3px solid var(--bms-accent);
+    margin-top: 17px;
+    padding: 16px;
+    color: #d4d6de;
+    border-radius: 4px;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* FIRE AND GAS MONITORING */
+
+.bms-detector-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.bms-detector {
+    padding: 20px 15px;
+    background: #1b1e25;
+    border: 1px solid var(--bms-border);
+    border-radius: 8px;
+}
+
+.detector-dot {
+    display: block;
+    width: 10px;
+    height: 10px;
+    background: var(--bms-green);
+    box-shadow: 0 0 12px #78c4a255;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.bms-detector strong {
+    display: block;
+    color: var(--bms-white);
+    font-size: 12px;
+}
+
+.bms-detector small {
+    color: var(--bms-muted);
+    display: block;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.bms-detector.triggered {
+    border-color: var(--bms-red);
+    background: #38262c;
+}
+
+.bms-detector.triggered .detector-dot {
+    background: var(--bms-red);
+    box-shadow: 0 0 15px var(--bms-red);
+    animation: bms-alarm-pulse 1s infinite;
+}
+
+@keyframes bms-alarm-pulse {
+    50% {
+        opacity: .4;
+    }
+}
+
+.bms-alarm-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.bms-danger-button,
+.bms-secondary-button {
+    border-radius: 6px;
+    padding: 11px 16px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.bms-danger-button {
+    color: #f49c9c;
+    border: 1px solid #84505a;
+    background: #3a272e;
+}
+
+.bms-secondary-button {
+    color: #d4d6df;
+    border: 1px solid #505460;
+    background: #2b2e37;
+}
+
+.bms-alarm-message {
+    margin-top: 18px;
+    background: #40282e;
+    border: 1px solid #945461;
+    border-radius: 7px;
+    padding: 17px;
+    color: #ffa7a7;
+    font-size: 13px;
+}
+
+.bms-alarm-message p {
+    color: #edc7ce;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* EVENT LOG */
+
+.bms-event-log {
+    max-height: 250px;
+    min-height: 80px;
+    overflow-y: auto;
+    background: #1b1e25;
+    border: 1px solid var(--bms-border);
+    border-radius: 8px;
+    padding: 8px 16px;
+}
+
+.bms-event {
+    display: grid;
+    grid-template-columns: 65px 65px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--bms-border);
+    font-size: 11px;
+    line-height: 1.5;
+    color: #dadce3;
+}
+
+.bms-event:last-child {
+    border-bottom: 0;
+}
+
+.bms-event-time {
+    color: var(--bms-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.bms-event-type {
+    color: var(--bms-green);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.bms-event.warning .bms-event-type {
+    color: var(--bms-amber);
+}
+
+.bms-event.danger .bms-event-type {
+    color: var(--bms-red);
+}
+
+
+/* FOOTER */
+
+.bms-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 6px;
+}
+
+.bms-footer p {
+    color: var(--bms-muted);
+    font-size: 10px;
+    margin-bottom: 0;
+}
+
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 1000px) {
+
+    .bms-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bms-scenario-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .bms-dashboard {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .bms-two-columns {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .bms-panel {
+        padding: 17px;
+    }
+
+    .bms-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .bms-header-right {
+        align-items: flex-start;
+    }
+
+    .bms-kpi {
+        padding: 14px;
+    }
+
+    .bms-detector-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bms-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bms-power-diagram {
+        padding: 5px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bms-flow.energized,
+    .bms-detector.triggered .detector-dot {
+        animation: none;
+    }
+
+    .bms-dashboard * {
+        transition: none !important;
+    }
+
+}

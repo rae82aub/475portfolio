@@ -1,0 +1,4 @@
+.DS_Store
+.qodo/
+.vscode/
+__pycache__/

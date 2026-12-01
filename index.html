@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="Rawan El Anouti’s EECE 475 academic portfolio at the American University of Beirut."
+        name="description" />
+    <title>Rawan El Anouti | EECE 475</title>
+    <link href="style.css" rel="stylesheet" />
+    <script defer="" src="script.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+
+<!-- ==================== NAVIGATION ==================== -->
+
+<header>
+
+    <nav class="wrap">
+
+        <a class="brand" href="index.html#home">
+            RAE<span>.</span> <small>EECE 475</small>
+        </a>
+
+        <button
+            class="menu"
+            aria-controls="navlinks"
+            aria-expanded="false">
+            Menu ☰
+        </button>
+
+        <div id="navlinks">
+
+            <a href="index.html#about">
+                About
+            </a>
+
+            <a href="index.html#learning">
+                Course learning
+            </a>
+
+
+
+            <a href="interactive.html">
+                Interactive engineering
+            </a>
+
+            <a href="geotechnical.html">
+                Field observations
+            </a>
+
+            <a href="cinemacity.html">
+                Final project
+            </a>
+
+            <a href="index.html#reflection">
+                Acknowledgment
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+    <main id="main">
+        <section class="hero" id="home">
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="eyebrow">American University of Beirut / Academic portfolio</p>
+                    <h1>Building<br />Management<br /><em>Systems.</em></h1>
+                    <p class="lead">From engineering theory to real-world electrical systems.</p>
+                    <div class="actions"><a class="button" href="#learning">Explore my learning ↓</a><a
+                            class="button outline" href="cinemacity.html">View final project ↗</a></div>
+                    <p class="byline">RAWAN EL ANOUTI <span> / </span> EECE 475</p>
+                </div><svg aria-label="Decorative electrical distribution schematic" class="schematic" role="img"
+                    viewbox="0 0 320 330">
+                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect height="45" rx="3" width="100" x="110" y="15"></rect>
+                        <path d="M160 60V95H65V130M160 95V130M160 95H255V130"></path>
+                        <rect height="55" rx="3" width="80" x="25" y="130"></rect>
+                        <rect height="55" rx="3" width="80" x="120" y="130"></rect>
+                        <rect height="55" rx="3" width="80" x="215" y="130"></rect>
+                        <path d="M65 185V230H35V265M65 230H95V265M160 185V265M255 185V230H225V265M255 230H285V265">
+                        </path>
+                        <circle cx="35" cy="278" r="13"></circle>
+                        <circle cx="95" cy="278" r="13"></circle>
+                        <circle cx="160" cy="278" r="13"></circle>
+                        <circle cx="225" cy="278" r="13"></circle>
+                        <circle cx="285" cy="278" r="13"></circle>
+                    </g>
+                    <g fill="currentColor" font-family="sans-serif" font-size="11" text-anchor="middle"><text x="160"
+                            y="42">SUPPLY</text><text x="65" y="162">POWER</text><text x="160"
+                            y="162">CONTROL</text><text x="255" y="162">BACKUP</text><text x="160" y="320">CONCEPTUAL
+                            DISTRIBUTION</text></g>
+                </svg>
+            </div>
+        </section>
+        <section class="wrap section about" id="about">
+            <div class="portrait"><img alt="Rawan El Anouti" src="assets/profile.jpg" /><span>01 / ABOUT ME</span></div>
+            <div>
+                <h2>About me.</h2>
+                <p>My name is Rawan El Anouti, and I am a Computer and Communications Engineering student at AUB.
+                    Throughout my studies, I have developed an interest in the real life, practical application of
+                    engineering concepts.</p>
+                <p>EECE 475 introduced me to electrical power distribution and building electrical systems from a
+                    practical engineering perspective. Through lectures, calculations, assignments, and projects, I
+                    learned how engineers estimate electrical loads, select cables and protective devices, and design
+                    safe and efficient electrical distribution systems.</p>
+                <p>This portfolio presents the knowledge, assignments, calculations, projects, and practical skills I
+                    developed throughout EECE 475. It documents my progress in understanding electrical distribution
+                    systems in buildings, electrical loads, protective devices, cables, voltage-drop calculations, and
+                    related building-management concepts.</p>
+            </div>
+        </section>
+        <section class="learning section" id="learning">
+            <div class="wrap">
+                <p class="eyebrow">02 / Course learning</p>
+                <h2>What I learned.</h2>
+                <p class="intro">Explore the concepts that shaped my understanding of building electrical systems.</p>
+                <div class="toolbar"><label for="search">Find a topic</label><input id="search"
+                        placeholder="Search topics or keywords…" type="search" /><button id="expand">Expand all</button>
+                </div>
+                <p hidden="" id="empty">No matching topics.</p>
+                <div id="topics">
+                    <details open="">
+                        <summary><span class="num">01</span><span>Understanding a Building as a Complete Electrical
+                                System</span></summary>
+                        <div class="content">
+                            <p>One of the most important things I learned in EECE 475 was to stop looking at electrical
+                                components individually and instead understand the building as one complete electrical
+                                system.</p>
+                            <p>Electric power passes through different stages before reaching the final load. The power
+                                system includes generation, transmission, and distribution.</p>
+                            <p>One of the main things I learned from this course is to start any electrical design by
+                                asking: <strong>What types of loads does the building have, and what are their
+                                    electrical requirements?</strong></p>
+                            <div class="process">
+                                <span>Generation</span><b>→</b><span>Transmission</span><b>→</b><span>Distribution</span><b>→</b><span>Load</span>
+                            </div>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">02</span><span>Electrical Load Assessment and System Planning</span>
+                        </summary>
+                        <div class="content">
+                            <p>I learned that before selecting cables, circuit breakers, generators, or other equipment,
+                                an electrical engineer first needs to understand the electrical load of the building.
+                            </p>
+                            <p>Electrical load assessment predicts the expected power and energy consumption of the
+                                building. It considers the different electrical loads, occupancy, and operating hours,
+                                and it affects the sizing of cables and equipment.</p>
+                            <p>I also learned that the total connected load is usually greater than the actual demand
+                                because all equipment does not operate at the same time. This concept is called load
+                                diversity. Demand and diversity factors are therefore important when estimating the
+                                realistic electrical demand of a building.</p>
+                            <p>This changed the way I think about electrical design. Instead of simply adding all the
+                                loads together, I learned to consider how the building is actually used.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">03</span><span>Designing Safe Electrical Installations</span>
+                        </summary>
+                        <div class="content">
+                            <p>Another major part of the course was understanding electrical safety. <strong>Electrical
+                                    fires are one of the most serious hazards that we should avoid at all
+                                    costs.</strong> Therefore, electrical systems must be designed so that cables,
+                                equipment, and people are protected during abnormal operating conditions. I learned that
+                                there are three major electrical faults that we should give serious attention to which
+                                are: overloads, short circuits, and ground faults.</p>
+                            <p>This is why protective devices are created in order to disconnect a circuit when
+                                dangerous conditions occur. Examples include miniature circuit breakers, molded-case
+                                circuit breakers, fuses, and residual-current protection devices.</p>
+                            <p>Protection is not only about choosing a breaker. The breaker, cable, load, and expected
+                                fault conditions must work together correctly.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">04</span><span>Cable Selection and Electrical Distribution</span>
+                        </summary>
+                        <div class="content">
+                            <p>A cable is made of three parts: the conductor, an insulation, and a sheath. Copper and
+                                aluminum are common conductor materials, while insulation prevents unintended current
+                                paths and the sheath provides external protection.</p>
+                            <p>Choosing a cable is much more than choosing a conductor that can carry the normal
+                                operating current. The course emphasized that incorrect cable sizing can create both
+                                technical and economic problems. <strong>An undersized cable can overheat and become
+                                    dangerous, while an oversized cable increases cost unnecessarily.</strong></p>
+                            <p>Cable selection depends on factors such as:</p>
+                            <ul class="chips">
+                                <li>Type of load</li>
+                                <li>Cable material</li>
+                                <li>Cable insulation</li>
+                                <li>Installation method</li>
+                                <li>Derating factors</li>
+                                <li>Current-carrying capacity</li>
+                                <li>Manufacturer tables</li>
+                                <li>Voltage drop</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">05</span><span>From Calculations to Equipment Selection</span>
+                        </summary>
+                        <div class="content">
+                            <p>A large part of EECE 475 involved turning engineering requirements into actual equipment
+                                selections.</p>
+                            <p>This was one of the most useful parts of the course because it showed me how theoretical
+                                equations become practical design decisions. Instead of only solving equations, I
+                                learned that the general engineering process is:</p>
+                            <ol>
+                                <li>Understand the load.</li>
+                                <li>Determine the required current or power.</li>
+                                <li>Consider operating conditions.</li>
+                                <li>Select the appropriate equipment.</li>
+                                <li>Verify that the selection satisfies electrical limits.</li>
+                                <li>Check safety and performance.</li>
+                            </ol>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">06</span><span>Voltage Drop and Performance</span></summary>
+                        <div class="content">
+                            <p>Even when a cable can safely carry the required current, its size may still be
+                                unacceptable if the voltage drop is too high.</p>
+                            <p>Voltage decreases along a conductor because of cable resistance and reactance. This means
+                                that the voltage received by the load may be lower than the voltage supplied at the
+                                source.</p>
+                            <p>The voltage drop therefore has to remain within acceptable limits.</p>
+                            <p>I learned how the result depends on:</p>
+                            <ul class="chips">
+                                <li>Current</li>
+                                <li>Cable length</li>
+                                <li>Resistance</li>
+                                <li>Reactance</li>
+                                <li>Power factor</li>
+                                <li>Single-phase or three-phase operation</li>
+                            </ul>
+                            <p>This taught me that cable sizing must consider both thermal capacity and electrical
+                                performance.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">07</span><span>Energy Efficiency and Electrical Control</span>
+                        </summary>
+                        <div class="content">
+                            <p>The course also showed me that electrical engineering is not only about supplying enough
+                                power. A good design should also operate efficiently.</p>
+                            <p>Motors are especially important because they can represent a significant portion of
+                                electrical energy consumption.</p>
+                            <p>I learned that choosing the correct motor and drive combination can improve system
+                                performance and reduce energy use.</p>
+                            <p>Variable Frequency Drives are adjustable-speed drive systems that can control motor speed
+                                and provide energy savings compared with operating motors continuously at constant
+                                speed.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">08</span><span>Lighting Design</span></summary>
+                        <div class="content">
+                            <p>Lighting was another area where I saw the difference between simply installing equipment
+                                and actually designing a system.</p>
+                            <p>Good lighting design considers more than whether an area looks bright enough.</p>
+                            <p>The system should provide adequate illumination while also considering:</p>
+                            <ul class="chips">
+                                <li>Energy consumption</li>
+                                <li>Uniformity</li>
+                                <li>Glare</li>
+                                <li>Fixture selection</li>
+                                <li>Mounting height</li>
+                                <li>Light distribution</li>
+                                <li>Required illumination level</li>
+                                <li>Light pollution</li>
+                            </ul>
+                            <p>Outdoor lighting can be used for roads, parking lots, parks, buildings, landscaping, and
+                                pedestrian pathways.</p>
+                            <p>I also learned about light pollution, including wasted light, glare, and artificial light
+                                reaching places where it is not required.</p>
+                            <p>The lighting calculations helped me understand how engineering design can balance
+                                visibility, comfort, efficiency, and cost.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">09</span><span>Backup Power and Continuity</span></summary>
+                        <div class="content">
+                            <p>One of the most practical parts of the course was learning what happens when the normal
+                                electrical supply fails.</p>
+                            <p>I learned that different loads have different levels of importance and therefore require
+                                different backup strategies.</p>
+                            <h3>Backup Generators</h3>
+                            <p>The course distinguishes between:</p>
+                            <ul>
+                                <li>Emergency generators</li>
+                                <li>Legally required standby generators</li>
+                                <li>Additional standby commercial generators</li>
+                            </ul>
+                            <p>Emergency systems are used for critical life-safety loads and must provide backup power
+                                quickly. The course states that emergency generators must supply required safety systems
+                                within approximately 10 seconds.</p>
+                            <p>Other standby systems can have longer transfer times depending on the importance of the
+                                load.</p>
+                            <h3>UPS Systems</h3>
+                            <p>I also learned about Uninterruptible Power Supply systems.</p>
+                            <p>A UPS differs from a generator because it can provide near-instantaneous protection when
+                                the normal input power disappears. It uses stored energy from batteries or other storage
+                                systems to maintain the load temporarily.</p>
+                            <p>The main UPS types studied were:</p>
+                            <ul class="chips">
+                                <li>Standby UPS</li>
+                                <li>Line-interactive UPS</li>
+                                <li>Online UPS</li>
+                            </ul>
+                            <h3>Battery Storage</h3>
+                            <p>I learned that battery systems can be used not only inside UPS systems but also as larger
+                                energy-storage systems.</p>
+                            <p>Battery Energy Storage Systems store electrical energy and release it when needed.</p>
+                            <p>The course introduced several types of batteries, including:</p>
+                            <ul class="chips">
+                                <li>Lithium-ion</li>
+                                <li>Lead-acid</li>
+                                <li>Redox flow</li>
+                                <li>Sodium-sulfur</li>
+                                <li>Zinc-bromine flow batteries</li>
+                            </ul>
+                            <p>Battery selection depends on several considerations, including capacity, voltage,
+                                operating time, battery type, and application.</p>
+                            <p>This helped me understand why battery sizing is an important part of backup and
+                                renewable-energy system design.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">10</span><span>Renewable Energy and Photovoltaic Systems</span>
+                        </summary>
+                        <div class="content">
+                            <p>The photovoltaic section connected many of the earlier course topics together.</p>
+                            <p>I learned how photovoltaic cells convert solar radiation directly into electricity
+                                without moving mechanical parts.</p>
+                            <p>The course also explained the basic operation of a PV cell. Photons generate
+                                electron-hole pairs inside the semiconductor material, and the electric field inside the
+                                p-n junction separates these charges. When an external circuit is connected, the cell
+                                can supply electrical current and power.</p>
+                            <div class="process"><span>Sunlight</span><b>→</b><span>PV cell</span><b>→</b><span>DC
+                                    electricity</span></div>
+                        </div>
+                    </details>
+
+                    <details>
+                        <summary><span class="num">11</span><span>Contactors, Relays and Motor Control</span></summary>
+                        <div class="content">
+                            <p>I learned that relays and contactors use electromagnetic coils to switch contacts, but
+                                serve different purposes. Relays are mainly used in control circuits, while contactors
+                                switch heavier loads such as motors and lighting.</p>
+                            <p>The main contacts supply power to the load, while auxiliary contacts provide control
+                                functions such as maintaining a START command or indicating that a motor is running.
+                                Normally open (NO) and normally closed (NC) contacts change state when the coil is
+                                energized.</p>
+                            <ul class="chips">
+                                <li>Coils A1–A2</li>
+                                <li>NO / NC contacts</li>
+                                <li>Overload protection</li>
+                                <li>Interlocking</li>
+                                <li>Hand-Off-Auto</li>
+                            </ul>
+                            <p>I also studied motor starters, overload relays, direct-on-line and star-delta starting,
+                                and electrical and mechanical interlocking. This helped me understand how a low-power
+                                control circuit can safely operate a higher-power load.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">12</span><span>Instrumentation and Control Basics</span></summary>
+                        <div class="content">
+                            <p>I learned that measurement is the starting point of automatic control. A measuring
+                                instrument detects a physical change, conditions the signal and makes it available for
+                                display or transmission. Indicators show the current value, while recorders preserve its
+                                history.</p>
+                            <p>A control loop includes a sensor, a controller and a final control element. The
+                                controller uses a desired set-point and, in a closed-loop system, the measured process
+                                variable to determine the required action. An open-loop system does not use this
+                                feedback.</p>
+                            <ul class="chips">
+                                <li>Set-point</li>
+                                <li>Process variable</li>
+                                <li>Feedback</li>
+                                <li>Range and span</li>
+                                <li>Accuracy</li>
+                            </ul>
+                            <p>For example, a heating system controlled only by a timer is open-loop, while a
+                                thermostat-controlled system uses temperature feedback. I also learned to consider
+                                instrument range, span and accuracy when selecting a measurement device.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">13</span><span>Field Instruments, Sensors and Actuators</span>
+                        </summary>
+                        <div class="content">
+                            <p>I learned how sensors detect changes in physical quantities such as temperature,
+                                pressure, humidity, light and motion. A transducer converts energy from one form to
+                                another, and signal conditioning makes the measured information usable by the control
+                                system.</p>
+                            <p>Sensors provide the information needed to monitor a building, while actuators respond to
+                                control signals by producing mechanical movement. Examples include valves and dampers
+                                used to regulate HVAC systems.</p>
+                            <ul class="chips">
+                                <li>Temperature</li>
+                                <li>Pressure</li>
+                                <li>Water flow</li>
+                                <li>Humidity</li>
+                                <li>Air quality</li>
+                                <li>Actuators</li>
+                            </ul>
+                            <p>This taught me that automation depends on both reliable measurements and suitable devices
+                                to carry out the control action.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">14</span><span>Building Automation Systems (BAS)</span></summary>
+                        <div class="content">
+                            <p>This chapter brought together many of the earlier concepts. I learned that a Building
+                                Automation System centralizes the monitoring and control of building services such as
+                                HVAC, power, lighting, fire and security systems.</p>
+                            <p>The system connects field sensors and actuators through input/output modules, controllers
+                                and communication networks. Operator workstations provide an interface for real-time
+                                monitoring, schedules and control targets. I studied analog and digital signals as well
+                                as communication protocols such as BACnet and Modbus.</p>
+                            <ul class="chips">
+                                <li>HMI</li>
+                                <li>Controllers</li>
+                                <li>I/O modules</li>
+                                <li>BACnet</li>
+                                <li>Modbus</li>
+                                <li>PLC / SCADA</li>
+                            </ul>
+                            <p>I now understand why building automation is not just a monitoring screen. It connects
+                                measurements, decisions and equipment operation to improve comfort, energy efficiency
+                                and maintenance response.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">15</span><span>Energy Metering and Monitoring</span></summary>
+                        <div class="content">
+                            <p>I learned that energy management requires reliable information about how a building
+                                consumes energy. Electricity meters can monitor voltage, current, frequency, power,
+                                energy consumption and power factor. Other meters monitor gas, steam and air usage.</p>
+                            <p>Smart meters provide more detailed and timely information than meters that only record
+                                accumulated consumption. Metering systems can collect readings through Modbus and
+                                transmit them to a workstation for logging and analysis.</p>
+                            <ul class="chips">
+                                <li>Real-time readings</li>
+                                <li>Power factor</li>
+                                <li>Smart meters</li>
+                                <li>Modbus RS485</li>
+                                <li>Consumption trends</li>
+                            </ul>
+                            <p>This helped me understand how consumption reports and abnormal energy-use patterns can
+                                reveal inefficient operation, support cost planning and identify opportunities for
+                                improvement. I also learned that connected meters introduce data privacy and security
+                                considerations.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">16</span><span>Energy Efficiency in Buildings</span></summary>
+                        <div class="content">
+                            <p>I learned that energy efficiency means delivering the same useful performance with less
+                                energy. The course distinguished this from energy conservation, which involves changes
+                                in operating habits, such as switching off unused equipment.</p>
+                            <p>An efficient building must maintain its functionality and occupant comfort while reducing
+                                waste. Opportunities include efficient lighting, suitable motor drives, HVAC scheduling
+                                and set-point optimization, maintenance and improved building insulation.</p>
+                            <ul class="chips">
+                                <li>LED lighting</li>
+                                <li>HVAC optimization</li>
+                                <li>Occupancy controls</li>
+                                <li>Building envelope</li>
+                                <li>Simple payback</li>
+                            </ul>
+                            <p>I also learned that improvement measures should be assessed technically and financially.
+                                Simple payback compares the initial investment with annual cost savings, but does not
+                                capture every lifecycle consideration. This changed my perspective from simply reducing
+                                consumption to improving overall building performance.</p>
+                        </div>
+                    </details>
+                    <details>
+                        <summary><span class="num">17</span><span>Energy Audits and Improvement Recommendations</span>
+                        </summary>
+                        <div class="content">
+                            <p>I learned how an energy audit evaluates a building’s consumption, identifies major energy
+                                users and detects inefficient operating practices without sacrificing the required
+                                service.</p>
+                            <p>The audit process includes evaluation, testing and efficiency recommendations. It
+                                examines electrical distribution, lighting, HVAC, motors, pumps, the building envelope
+                                and other energy-consuming systems. Historical consumption and costs help establish how
+                                the building is currently performing.</p>
+                            <ul class="chips">
+                                <li>Evaluation</li>
+                                <li>Testing</li>
+                                <li>Energy savings</li>
+                                <li>Cost savings</li>
+                                <li>Recommendations</li>
+                            </ul>
+                            <p>The course also introduced calculations for energy consumption, energy cost, percentage
+                                savings and simple payback. This helped me understand how engineers can prioritize
+                                recommendations based on both technical and financial benefits, rather than proposing
+                                improvements without evidence.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="interactive">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    Beyond theory / Interactive engineering
+                </p>
+
+                <h2>Learning through interaction.</h2>
+
+                <p>
+                    An interactive exploration of selected engineering
+                    concepts studied throughout EECE 475. These digital
+                    demonstrations combine theoretical knowledge,
+                    practical engineering applications and programming.
+                </p>
+
+<div class="bms-home-preview">
+
+    <div class="bms-home-content">
+
+        <p class="eyebrow">
+            Featured interactive experience
+        </p>
+
+        <h3>Building Command Center.</h3>
+
+        <p>
+            Explore a simulated Building Management System
+            through an interactive control interface.
+            Monitor electrical demand, control building services,
+            simulate power failures and investigate fire and gas alarms.
+        </p>
+
+        <a href="interactive.html#bms" class="button">
+            Launch BMS dashboard ↗
+        </a>
+
+    </div>
+
+    <div class="bms-home-metrics">
+
+        <div>
+            <span>Electrical systems</span>
+            <strong>Live monitoring</strong>
+        </div>
+
+        <div>
+            <span>Building services</span>
+            <strong>Interactive control</strong>
+        </div>
+
+        <div>
+            <span>Operating conditions</span>
+            <strong>4 scenarios</strong>
+        </div>
+
+        <div>
+            <span>Life safety</span>
+            <strong>Alarm simulation</strong>
+        </div>
+
+    </div>
+
+</div>
+
+
+                <div class="project-grid">
+
+                    <article>
+
+                        <h3>01 / Building Systems</h3>
+
+                        <p>
+                            Explore the relationship between electrical
+                            distribution, renewable energy, backup power
+                            and building automation.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>02 / Motor Control</h3>
+
+                        <p>
+                            Operate a simulated motor control panel and
+                            observe the role of contactors and overload
+                            protection.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>03 / Solar Energy</h3>
+
+                        <p>
+                            Investigate how photovoltaic system parameters
+                            affect estimated electricity production.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <h3>04 / Battery Storage</h3>
+
+                        <p>
+                            Calculate preliminary battery capacity based
+                            on electrical load, backup duration and
+                            discharge limitations.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <a href="interactive.html" class="button" style="margin-top: 25px; display: inline-block;">
+
+                    Explore interactive engineering →
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+<!-- ==================== FIELD OBSERVATIONS ==================== -->
+
+<section class="section" id="field-observations">
+
+    <div class="wrap">
+
+        <p class="eyebrow">
+            Additional experience / Campus field observations
+        </p>
+
+        <div class="geo-preview">
+
+            <div class="geo-preview-content">
+
+                <h2>
+                    Inside the AUB<br>
+                    <em>Geotechnical Laboratory.</em>
+                </h2>
+
+                <p class="geo-lead">
+                    Exploring the engineering systems behind
+                    a working university laboratory.
+                </p>
+
+                <p>
+                    Beyond our final project at Cinemacity,
+                    I also explored the Geotechnical Laboratory
+                    at the American University of Beirut.
+                </p>
+
+                <p>
+                    The laboratory provided another opportunity
+                    to observe how electrical power, mechanical
+                    equipment, control systems and building
+                    infrastructure support engineering activities.
+                </p>
+
+                <p>
+                    Through photographic documentation, I examined
+                    laboratory testing equipment, motorized systems,
+                    temperature-controlled ovens, electrical
+                    installations and supporting building services.
+                </p>
+
+                <a href="geotechnical.html" class="button">
+                    Explore field observations ↗
+                </a>
+
+            </div>
+
+            <figure class="geo-preview-image">
+
+                <a href="geotechnical.html">
+
+                    <img
+                        src="assets/geotechnical/geo-ceiling.jpg"
+                        alt="AUB Geotechnical Laboratory"
+                        loading="lazy">
+
+                </a>
+
+                <figcaption>
+                    American University of Beirut ·
+                    Geotechnical Laboratory
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+
+        <!-- FIELD OBSERVATION TOPICS -->
+
+        <div class="geo-topic-grid">
+
+            <article class="geo-topic-card">
+
+                <span class="geo-number">01</span>
+
+                <h3>Testing Equipment</h3>
+
+                <p>
+                    Motorized testing machines, sieve shakers,
+                    compression testing equipment and loading frames.
+                </p>
+
+            </article>
+
+            <article class="geo-topic-card">
+
+                <span class="geo-number">02</span>
+
+                <h3>Electrical Controls</h3>
+
+                <p>
+                    Machine control panels, operating switches,
+                    digital interfaces and electrical safety features.
+                </p>
+
+            </article>
+
+            <article class="geo-topic-card">
+
+                <span class="geo-number">03</span>
+
+                <h3>Thermal Systems</h3>
+
+                <p>
+                    Laboratory drying ovens, temperature regulation
+                    and controlled specimen preparation.
+                </p>
+
+            </article>
+
+            <article class="geo-topic-card">
+
+                <span class="geo-number">04</span>
+
+                <h3>Building Infrastructure</h3>
+
+                <p>
+                    Lighting, electrical outlets, cable trays,
+                    ventilation ducts, overhead lifting equipment
+                    and life-safety infrastructure.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <section class="project section" id="project">
+            <div class="wrap case-hero">
+                <div>
+                    <p class="eyebrow">04 / Final project · Field investigation</p>
+                    <h2>Cinemacity<br /><em>Beirut Souks.</em></h2>
+                    <p class="lead">Exploring the electrical and building management systems behind a working cinema.
+                    </p>
+                    <p>Discover our site observations, photographs, engineering analysis and recommendations in a
+                        dedicated case study.</p><a class="button" href="cinemacity.html">Explore final project ↗</a>
+                </div>
+                <figure class="site-photo"><a href="cinemacity.html"><img alt="Cinema entrance and lobby" loading="lazy"
+                            src="assets/cinemacity/8027.jpg" /></a>
+                    <figcaption>Cinemacity Beirut Souks · Site visit</figcaption>
+                </figure>
+            </div>
+        </section>
+        
+<!-- ==================== ACKNOWLEDGMENT ==================== -->
+
+<section class="wrap section" id="reflection">
+
+    <p class="eyebrow">05 / Acknowledgment</p>
+
+    <h2>Thank you.</h2>
+
+    <p>
+        I would like to express my sincere appreciation to
+        <strong>Dr. Malek Chebaro</strong> for his guidance,
+        dedication and support throughout EECE 475.
+    </p>
+
+    <p>
+        His practical approach to teaching made the course
+        particularly engaging and helped me develop a deeper
+        understanding of electrical systems and building
+        management beyond theoretical concepts.
+    </p>
+
+    <p>
+        I especially appreciated the emphasis on real-world
+        applications, which encouraged me to explore how
+        engineering principles are implemented in actual
+        buildings and everyday environments.
+    </p>
+
+    <p>
+        Thank you for a valuable and enriching learning
+        experience throughout the semester.
+    </p>
+
+    <div class="acknowledgment-signature">
+        <strong>Rawan El Anouti</strong>
+        <span>EECE 475 · Fall 2026</span>
+        <span>American University of Beirut</span>
+    </div>
+
+</section>
+
+    </main>
+    <footer>
+        <div class="wrap"><strong>Rawan El Anouti · EECE 475</strong><span>American University of Beirut</span><a
+                href="#home">Back to top ↑</a></div>
+    </footer>
+</body>
+
+</html>

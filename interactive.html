@@ -1,0 +1,1440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interactive Engineering | EECE 475</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="interactive.css">
+    <link rel="stylesheet" href="bms.css">
+    <link rel="stylesheet" href="smart-building.css">
+
+    <script defer src="smart-building.js"></script>
+
+    <script defer src="script.js"></script>
+    <script defer src="interactive.js"></script>
+    <script defer src="bms.js"></script>
+</head>
+
+<body class="project-page">
+
+
+<!-- ==================== NAVIGATION ==================== -->
+
+<header>
+
+    <nav class="wrap">
+
+        <a class="brand" href="index.html#home">
+            RAE<span>.</span> <small>EECE 475</small>
+        </a>
+
+        <button
+            class="menu"
+            aria-controls="navlinks"
+            aria-expanded="false">
+            Menu ☰
+        </button>
+
+        <div id="navlinks">
+
+            <a href="index.html#about">
+                About
+            </a>
+
+            <a href="index.html#learning">
+                Course learning
+            </a>
+
+
+            <a href="interactive.html">
+                Interactive engineering
+            </a>
+
+            <a href="geotechnical.html">
+                Field observations
+            </a>
+
+            <a href="cinemacity.html">
+                Final project
+            </a>
+
+            <a href="index.html#reflection">
+                Acknowledgment
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+    <main>
+
+        <section class="engineering-hero">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    EECE 475 / Beyond the classroom
+                </p>
+
+                <a class="back-link" href="index.html">
+                    ← Back to portfolio
+                </a>
+
+                <h1>
+                    Engineering<br>
+                    <em>in action.</em>
+                </h1>
+
+                <p class="engineering-intro">
+                    Understanding engineering through interaction.
+                    This section brings selected concepts from
+                    EECE 475 to life through interactive models,
+                    simulations and calculations.
+                </p>
+
+                <p>
+                    These demonstrations are my way of connecting
+                    theoretical knowledge with practical applications
+                    and making complex engineering concepts easier
+                    to understand.
+                </p>
+
+                <div class="engineering-nav">
+                    <a href="#smart-building" class="featured-nav">
+                        Smart Building Explorer
+                    </a>
+
+                    <a href="#bms" class="featured-nav">
+                        01 / Building Management System
+                    </a>
+
+                    <a href="#motor">
+                        02 / Motor control
+                    </a>
+
+                    <a href="#solar">
+                        03 / Solar energy
+                    </a>
+
+                    <a href="#battery">
+                        04 / Battery storage
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- INTERACTIVE SMART BUILDING EXPLORER -->
+
+<section class="engineering-section" id="smart-building">
+
+    <div class="wrap">
+
+        <p class="eyebrow">
+            Featured / Building systems integration
+        </p>
+
+        <h2>Explore a building from the inside.</h2>
+
+        <p class="section-intro">
+            Buildings are more than architectural structures.
+            Behind every occupied space is a network of
+            electrical, mechanical and control systems
+            working together.
+        </p>
+
+        <div id="smart-building-container"></div>
+
+        <p class="engineering-note">
+            This interactive architectural model represents
+            a conceptual building rather than the exact layout
+            of Cinemacity or the AUB Geotechnical Laboratory.
+            Selected photographs are taken from our field visits.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     INTERACTIVE BUILDING MANAGEMENT SYSTEM
+     ========================================== -->
+
+<section class="engineering-section" id="bms">
+
+    <div class="wrap">
+
+        <p class="eyebrow">Featured / Building automation</p>
+
+        <h2>Building Automation System.</h2>
+
+        <p class="section-intro">
+            An interactive representation of a Building Management
+            System, demonstrating how electrical distribution,
+            HVAC, lighting, energy monitoring and life-safety
+            systems can be supervised through a centralized interface.
+        </p>
+
+        <div class="bms-dashboard">
+
+            <!-- DASHBOARD HEADER -->
+
+            <div class="bms-header">
+
+                <div>
+                    <span class="bms-label">RAE / EECE 475</span>
+                    <h3>Building Management System</h3>
+                    <p>Virtual facility · Control and monitoring</p>
+                </div>
+
+                <div class="bms-header-right">
+
+                    <div class="bms-status" id="bms-status">
+                        <span class="bms-status-dot"></span>
+                        <span id="bms-status-text">
+                            System operational
+                        </span>
+                    </div>
+
+                    <span id="bms-clock">--:--:--</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- KEY PERFORMANCE INDICATORS -->
+
+            <div class="bms-kpi-grid">
+
+                <div class="bms-kpi">
+
+                    <div class="bms-kpi-top">
+                        <span>Electrical demand</span>
+                        <span class="bms-icon">ϟ</span>
+                    </div>
+
+                    <div class="bms-value">
+                        <span id="bms-demand">65.1</span>
+                        <small>kW</small>
+                    </div>
+
+                    <div class="bms-meter">
+                        <div id="bms-demand-bar"></div>
+                    </div>
+
+                    <span class="bms-muted">
+                        Simulated connected demand
+                    </span>
+
+                </div>
+
+
+                <div class="bms-kpi">
+
+                    <div class="bms-kpi-top">
+                        <span>Solar generation</span>
+                        <span class="bms-icon solar-icon">☀</span>
+                    </div>
+
+                    <div class="bms-value">
+                        <span id="bms-solar">24.6</span>
+                        <small>kW</small>
+                    </div>
+
+                    <div class="bms-meter solar-meter">
+                        <div id="bms-solar-bar"></div>
+                    </div>
+
+                    <span class="bms-muted">
+                        Photovoltaic production
+                    </span>
+
+                </div>
+
+
+                <div class="bms-kpi">
+
+                    <div class="bms-kpi-top">
+                        <span>Room temperature</span>
+                        <span class="bms-icon blue-icon">°</span>
+                    </div>
+
+                    <div class="bms-value">
+                        <span id="bms-room-temp">24.0</span>
+                        <small>°C</small>
+                    </div>
+
+                    <span class="bms-muted">
+                        Set-point:
+                        <strong id="bms-setpoint-display">
+                            23°C
+                        </strong>
+                    </span>
+
+                </div>
+
+
+                <div class="bms-kpi">
+
+                    <div class="bms-kpi-top">
+                        <span>UPS battery</span>
+                        <span class="bms-icon green-icon">▰</span>
+                    </div>
+
+                    <div class="bms-value">
+                        <span id="bms-battery">96.0</span>
+                        <small>%</small>
+                    </div>
+
+                    <div class="bms-meter battery-meter">
+                        <div id="bms-battery-bar"></div>
+                    </div>
+
+                    <span class="bms-muted" id="bms-battery-status">
+                        Standby / Charging
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- POWER DISTRIBUTION DIAGRAM -->
+
+            <div class="bms-panel">
+
+                <div class="bms-panel-heading">
+
+                    <div>
+                        <span class="bms-label">01 / Power systems</span>
+                        <h4>Electrical distribution overview</h4>
+                    </div>
+
+                    <span class="bms-muted">Conceptual single-line model</span>
+
+                </div>
+
+                <div class="bms-power-diagram">
+
+                    <svg viewBox="0 0 760 370"
+                        role="img"
+                        aria-label="Interactive electrical distribution diagram">
+
+                        <!-- POWER CONNECTIONS -->
+
+                        <g fill="none" stroke-width="2.5">
+
+                            <path id="bms-line-utility"
+                                class="bms-flow energized"
+                                d="M130 90 V125 H380 V150" />
+
+                            <path id="bms-line-solar"
+                                class="bms-flow energized"
+                                d="M380 90 V150" />
+
+                            <path id="bms-line-generator"
+                                class="bms-flow"
+                                d="M630 90 V125 H380" />
+
+                            <path id="bms-line-hvac"
+                                class="bms-flow energized"
+                                d="M380 215 V250 H130 V280" />
+
+                            <path id="bms-line-lighting"
+                                class="bms-flow energized"
+                                d="M380 215 V280" />
+
+                            <path id="bms-line-ups"
+                                class="bms-flow energized"
+                                d="M380 250 H630 V280" />
+
+                        </g>
+
+
+                        <!-- ENERGY SOURCES -->
+
+                        <g class="bms-svg-node">
+
+                            <rect id="bms-node-utility"
+                                class="bms-svg-box online"
+                                x="35" y="20"
+                                width="190" height="70" rx="9" />
+
+                            <text x="130" y="48" class="svg-title">
+                                UTILITY SUPPLY
+                            </text>
+
+                            <text id="bms-svg-utility"
+                                x="130" y="70" class="svg-status">
+                                ONLINE
+                            </text>
+
+                        </g>
+
+
+                        <g class="bms-svg-node">
+
+                            <rect id="bms-node-solar"
+                                class="bms-svg-box online"
+                                x="285" y="20"
+                                width="190" height="70" rx="9" />
+
+                            <text x="380" y="48" class="svg-title">
+                                SOLAR PV
+                            </text>
+
+                            <text id="bms-svg-solar"
+                                x="380" y="70" class="svg-status">
+                                24.6 kW
+                            </text>
+
+                        </g>
+
+
+                        <g class="bms-svg-node">
+
+                            <rect id="bms-node-generator"
+                                class="bms-svg-box"
+                                x="535" y="20"
+                                width="190" height="70" rx="9" />
+
+                            <text x="630" y="48" class="svg-title">
+                                GENERATOR
+                            </text>
+
+                            <text id="bms-svg-generator"
+                                x="630" y="70" class="svg-status">
+                                STANDBY
+                            </text>
+
+                        </g>
+
+
+                        <!-- MAIN DISTRIBUTION -->
+
+                        <rect id="bms-node-mdb"
+                            class="bms-svg-box main-board online"
+                            x="250" y="150"
+                            width="260" height="65" rx="9" />
+
+                        <text x="380" y="178" class="svg-title">
+                            MAIN DISTRIBUTION BOARD
+                        </text>
+
+                        <text id="bms-svg-mdb"
+                            x="380" y="199" class="svg-status">
+                            ENERGIZED
+                        </text>
+
+
+                        <!-- BUILDING LOADS -->
+
+                        <rect id="bms-node-hvac"
+                            class="bms-svg-box online"
+                            x="35" y="280"
+                            width="190" height="65" rx="9" />
+
+                        <text x="130" y="307" class="svg-title">
+                            HVAC
+                        </text>
+
+                        <text id="bms-svg-hvac"
+                            x="130" y="329" class="svg-status">
+                            RUNNING
+                        </text>
+
+
+                        <rect id="bms-node-lighting"
+                            class="bms-svg-box online"
+                            x="285" y="280"
+                            width="190" height="65" rx="9" />
+
+                        <text x="380" y="307" class="svg-title">
+                            LIGHTING
+                        </text>
+
+                        <text id="bms-svg-lighting"
+                            x="380" y="329" class="svg-status">
+                            ENABLED
+                        </text>
+
+
+                        <rect id="bms-node-ups"
+                            class="bms-svg-box online"
+                            x="535" y="280"
+                            width="190" height="65" rx="9" />
+
+                        <text x="630" y="307" class="svg-title">
+                            UPS / CRITICAL LOADS
+                        </text>
+
+                        <text id="bms-svg-ups"
+                            x="630" y="329" class="svg-status">
+                            SUPPLY AVAILABLE
+                        </text>
+
+                    </svg>
+
+                </div>
+
+                <div class="bms-legend">
+
+                    <span>
+                        <i class="legend-green"></i>
+                        Energized
+                    </span>
+
+                    <span>
+                        <i class="legend-gray"></i>
+                        Inactive / Standby
+                    </span>
+
+                    <span>
+                        <i class="legend-pink"></i>
+                        Main distribution
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- EQUIPMENT CONTROL AND ENERGY TREND -->
+
+            <div class="bms-two-columns">
+
+                <div class="bms-panel">
+
+                    <span class="bms-label">02 / Equipment control</span>
+
+                    <h4>Building services</h4>
+
+                    <div class="bms-equipment">
+
+                        <div class="bms-equipment-icon">❄</div>
+
+                        <div class="bms-equipment-info">
+
+                            <strong>HVAC system</strong>
+
+                            <span id="bms-hvac-status">
+                                Cooling enabled
+                            </span>
+
+                        </div>
+
+                        <button class="bms-toggle active"
+                            id="bms-hvac-toggle"
+                            aria-label="Toggle HVAC"
+                            aria-pressed="true">
+                            <span></span>
+                        </button>
+
+                    </div>
+
+                    <div class="bms-temperature-control">
+
+                        <div>
+                            <label for="bms-setpoint">
+                                Temperature set-point
+                            </label>
+
+                            <strong id="bms-temp-value">23°C</strong>
+                        </div>
+
+                        <input type="range"
+                            id="bms-setpoint"
+                            min="18" max="28"
+                            step="1" value="23">
+
+                        <div class="bms-range-labels">
+                            <span>18°C</span>
+                            <span>28°C</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="bms-equipment">
+
+                        <div class="bms-equipment-icon">☀</div>
+
+                        <div class="bms-equipment-info">
+
+                            <strong>General lighting</strong>
+
+                            <span id="bms-light-status">
+                                Lighting enabled
+                            </span>
+
+                        </div>
+
+                        <button class="bms-toggle active"
+                            id="bms-light-toggle"
+                            aria-label="Toggle general lighting"
+                            aria-pressed="true">
+                            <span></span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="bms-equipment">
+
+                        <div class="bms-equipment-icon">◈</div>
+
+                        <div class="bms-equipment-info">
+
+                            <strong>Ventilation</strong>
+
+                            <span id="bms-vent-status">
+                                Ventilation enabled
+                            </span>
+
+                        </div>
+
+                        <button class="bms-toggle active"
+                            id="bms-vent-toggle"
+                            aria-label="Toggle ventilation"
+                            aria-pressed="true">
+                            <span></span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="bms-equipment">
+
+                        <div class="bms-equipment-icon">▰</div>
+
+                        <div class="bms-equipment-info">
+
+                            <strong>Critical loads</strong>
+
+                            <span>UPS-supported equipment</span>
+
+                        </div>
+
+                        <span class="bms-online"
+                            id="bms-critical-status">ONLINE</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ENERGY MONITORING -->
+
+                <div class="bms-panel">
+
+                    <span class="bms-label">03 / Energy monitoring</span>
+
+                    <h4>Live demand trend</h4>
+
+                    <p class="bms-muted">
+                        Watch the demand change as you operate equipment.
+                    </p>
+
+                    <div class="bms-chart">
+
+                        <svg viewBox="0 0 400 210"
+                            role="img"
+                            aria-label="Simulated electrical demand trend">
+
+                            <defs>
+                                <linearGradient id="bms-chart-gradient"
+                                    x1="0" y1="0" x2="0" y2="1">
+
+                                    <stop offset="0%"
+                                        stop-color="#c88da3"
+                                        stop-opacity=".35" />
+
+                                    <stop offset="100%"
+                                        stop-color="#c88da3"
+                                        stop-opacity="0" />
+
+                                </linearGradient>
+                            </defs>
+
+                            <g class="bms-chart-grid">
+
+                                <path d="M40 20 H390" />
+                                <path d="M40 60 H390" />
+                                <path d="M40 100 H390" />
+                                <path d="M40 140 H390" />
+                                <path d="M40 180 H390" />
+
+                            </g>
+
+                            <g class="bms-chart-labels">
+
+                                <text x="5" y="24">100</text>
+                                <text x="12" y="64">75</text>
+                                <text x="12" y="104">50</text>
+                                <text x="12" y="144">25</text>
+                                <text x="18" y="184">0</text>
+
+                                <text x="40" y="202">Earlier</text>
+                                <text x="367" y="202">Now</text>
+
+                            </g>
+
+                            <path id="bms-chart-area"
+                                fill="url(#bms-chart-gradient)" />
+
+                            <polyline id="bms-chart-line"
+                                fill="none"
+                                stroke="#dfa5b9"
+                                stroke-width="3"
+                                stroke-linejoin="round"
+                                stroke-linecap="round" />
+
+                            <circle id="bms-chart-point"
+                                r="4"
+                                fill="#ffffff"
+                                stroke="#dfa5b9"
+                                stroke-width="2" />
+
+                        </svg>
+
+                    </div>
+
+                    <div class="bms-energy-stats">
+
+                        <div>
+                            <span>Utility contribution</span>
+                            <strong id="bms-grid-power">40.5 kW</strong>
+                        </div>
+
+                        <div>
+                            <span>Generator contribution</span>
+                            <strong id="bms-generator-power">0.0 kW</strong>
+                        </div>
+
+                        <div>
+                            <span>Solar contribution</span>
+                            <strong id="bms-solar-share">37.8%</strong>
+                        </div>
+
+                        <div>
+                            <span>Simulated operating savings</span>
+                            <strong id="bms-savings">0.0 kW</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OPERATING SCENARIOS -->
+
+            <div class="bms-panel">
+
+                <span class="bms-label">04 / Operating scenarios</span>
+
+                <h4>Change building operating conditions</h4>
+
+                <div class="bms-scenario-grid">
+
+                    <button class="bms-scenario selected"
+                        data-bms-mode="day">
+
+                        <span class="scenario-icon">☀</span>
+
+                        <strong>Daytime operation</strong>
+
+                        <small>
+                            Utility and solar supply
+                        </small>
+
+                    </button>
+
+
+                    <button class="bms-scenario"
+                        data-bms-mode="night">
+
+                        <span class="scenario-icon">☾</span>
+
+                        <strong>Nighttime operation</strong>
+
+                        <small>
+                            No photovoltaic production
+                        </small>
+
+                    </button>
+
+
+                    <button class="bms-scenario"
+                        data-bms-mode="eco">
+
+                        <span class="scenario-icon">↘</span>
+
+                        <strong>Energy-saving mode</strong>
+
+                        <small>
+                            Reduced demand
+                        </small>
+
+                    </button>
+
+
+                    <button class="bms-scenario"
+                        data-bms-mode="outage">
+
+                        <span class="scenario-icon">ϟ</span>
+
+                        <strong>Utility power failure</strong>
+
+                        <small>
+                            UPS and generator response
+                        </small>
+
+                    </button>
+
+                </div>
+
+                <div class="bms-scenario-message"
+                    id="bms-scenario-message"
+                    aria-live="polite">
+
+                    Normal daytime operation. Utility power and
+                    photovoltaic generation supply the building.
+
+                </div>
+
+            </div>
+
+
+            <!-- FIRE AND GAS -->
+
+            <div class="bms-panel">
+
+                <div class="bms-panel-heading">
+
+                    <div>
+                        <span class="bms-label">
+                            05 / Life safety
+                        </span>
+
+                        <h4>Fire &amp; Gas Monitoring</h4>
+                    </div>
+
+                    <span class="bms-online" id="bms-alarm-status">
+                        NORMAL
+                    </span>
+
+                </div>
+
+                <div class="bms-detector-grid">
+
+                    <div class="bms-detector" id="bms-smoke-detector">
+
+                        <span class="detector-dot"></span>
+
+                        <strong>Smoke detection</strong>
+
+                        <small id="bms-smoke-status">Normal</small>
+
+                    </div>
+
+                    <div class="bms-detector" id="bms-gas-detector">
+
+                        <span class="detector-dot"></span>
+
+                        <strong>Gas detection</strong>
+
+                        <small id="bms-gas-status">Normal</small>
+
+                    </div>
+
+                    <div class="bms-detector">
+
+                        <span class="detector-dot"></span>
+
+                        <strong>Emergency lighting</strong>
+
+                        <small>Available — simulated</small>
+
+                    </div>
+
+                </div>
+
+                <div class="bms-alarm-buttons">
+
+                    <button class="bms-danger-button"
+                        id="bms-fire-test">
+                        Simulate fire alarm
+                    </button>
+
+                    <button class="bms-danger-button"
+                        id="bms-gas-test">
+                        Simulate gas alarm
+                    </button>
+
+                    <button class="bms-secondary-button"
+                        id="bms-alarm-reset">
+                        Reset demonstration
+                    </button>
+
+                </div>
+
+                <div class="bms-alarm-message"
+                    id="bms-alarm-message"
+                    role="status"
+                    hidden>
+
+                    <strong id="bms-alarm-title">
+                        Alarm notification
+                    </strong>
+
+                    <p>
+                        A simulated signal has been received from
+                        the dedicated life-safety system.
+                        Actual emergency actions must follow the
+                        approved fire and gas control strategy.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENT HISTORY -->
+
+            <div class="bms-panel">
+
+                <div class="bms-panel-heading">
+
+                    <div>
+
+                        <span class="bms-label">06 / System history</span>
+
+                        <h4>Events &amp; alarms</h4>
+
+                    </div>
+
+                    <button class="bms-secondary-button"
+                        id="bms-clear-log">
+                        Clear log
+                    </button>
+
+                </div>
+
+                <div class="bms-event-log"
+                    id="bms-event-log"
+                    aria-live="polite">
+
+                </div>
+
+            </div>
+
+
+            <!-- DASHBOARD FOOTER -->
+
+            <div class="bms-footer">
+
+                <div>
+
+                    <span class="bms-label">
+                        EDUCATIONAL DEMONSTRATION
+                    </span>
+
+                    <p>
+                        Virtual building · Simulated operating data
+                    </p>
+
+                </div>
+
+                <button class="bms-secondary-button"
+                    id="bms-reset">
+                    Reset entire simulation
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+        <!-- MOTOR CONTROL SIMULATION -->
+
+        <section class="engineering-section alternate-section"
+            id="motor">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    02 / Electrical control
+                </p>
+
+                <h2>Understanding motor control.</h2>
+
+                <p class="section-intro">
+                    Explore how contactors, push buttons and overload
+                    relays work together to control and protect an
+                    electric motor.
+                </p>
+
+                <div class="simulation-grid">
+
+                    <div class="engineering-card motor-panel">
+
+                        <div class="panel-heading">
+                            <span>MOTOR CONTROL PANEL</span>
+                            <span>KM1</span>
+                        </div>
+
+                        <div class="indicator-row">
+
+                            <div>
+                                <div class="indicator green-light"
+                                    id="running-light"></div>
+                                RUNNING
+                            </div>
+
+                            <div>
+                                <div class="indicator red-light active"
+                                    id="stopped-light"></div>
+                                STOPPED
+                            </div>
+
+                            <div>
+                                <div class="indicator amber-light"
+                                    id="fault-light"></div>
+                                OVERLOAD
+                            </div>
+
+                        </div>
+
+                        <div class="motor-visual">
+
+                            <div class="motor-rotor" id="motor-rotor">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <p>Three-phase induction motor</p>
+
+                        </div>
+
+                        <div class="control-buttons">
+
+                            <button id="start-motor"
+                                class="control-button start-button">
+                                START
+                            </button>
+
+                            <button id="stop-motor"
+                                class="control-button stop-button">
+                                STOP
+                            </button>
+
+                        </div>
+
+                        <div class="control-buttons">
+
+                            <button id="trip-motor"
+                                class="secondary-control">
+                                Simulate overload
+                            </button>
+
+                            <button id="reset-motor"
+                                class="secondary-control">
+                                Reset protection
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="engineering-card explanation-panel">
+
+                        <p class="eyebrow">Live system status</p>
+
+                        <h3 id="motor-status" aria-live="polite">
+                            Motor stopped
+                        </h3>
+
+                        <p id="motor-description">
+                            The contactor coil is de-energized.
+                            The main contacts are open, preventing
+                            electrical power from reaching the motor.
+                        </p>
+
+                        <div class="equipment-status">
+
+                            <div>
+                                <span>Contactor coil</span>
+                                <strong id="coil-status">
+                                    De-energized
+                                </strong>
+                            </div>
+
+                            <div>
+                                <span>Main contacts</span>
+                                <strong id="contact-status">
+                                    Open
+                                </strong>
+                            </div>
+
+                            <div>
+                                <span>Overload relay</span>
+                                <strong id="overload-status">
+                                    Normal
+                                </strong>
+                            </div>
+
+                        </div>
+
+                        <h3>What I learned</h3>
+
+                        <p>
+                            A contactor allows a relatively low-power
+                            control circuit to switch a higher-power
+                            electrical load. An overload relay protects
+                            the motor by interrupting the control circuit
+                            when sustained excessive current is detected.
+                        </p>
+
+                        <p>
+                            This simulation illustrates the relationship
+                            between control logic, equipment operation
+                            and electrical protection.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="engineering-note">
+                    Simplified educational simulation of a direct-on-line
+                    motor starter. It does not represent a complete
+                    construction-ready motor control circuit.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOLAR CALCULATOR -->
+
+        <section class="engineering-section" id="solar">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    03 / Renewable energy
+                </p>
+
+                <h2>From sunlight to electricity.</h2>
+
+                <p class="section-intro">
+                    Explore how the number of photovoltaic panels,
+                    their rated power and environmental conditions
+                    influence estimated solar energy production.
+                </p>
+
+                <div class="simulation-grid">
+
+                    <div class="engineering-card calculator">
+
+                        <h3>Photovoltaic system calculator</h3>
+
+                        <label for="panel-count">
+                            Number of PV panels
+                        </label>
+
+                        <input type="number" id="panel-count"
+                            min="1" max="100000" value="86">
+
+                        <label for="panel-power">
+                            Rated power per panel (W)
+                        </label>
+
+                        <input type="number" id="panel-power"
+                            min="1" value="550">
+
+                        <label for="sun-hours">
+                            Peak sun hours per day
+                        </label>
+
+                        <input type="number" id="sun-hours"
+                            min="0" max="24" step="0.1" value="5">
+
+                        <label for="solar-efficiency">
+                            Overall performance ratio:
+                            <strong id="solar-efficiency-value">
+                                80%
+                            </strong>
+                        </label>
+
+                        <input type="range" id="solar-efficiency"
+                            min="40" max="100" value="80">
+
+                        <div class="calculator-formula">
+                            Daily energy = Rated system power
+                            × Peak sun hours × Performance ratio
+                        </div>
+
+                    </div>
+
+                    <div class="engineering-card result-panel">
+
+                        <p class="eyebrow">
+                            Estimated installed capacity
+                        </p>
+
+                        <div class="big-result">
+                            <span id="solar-capacity">47.30</span>
+                            <small>kWp</small>
+                        </div>
+
+                        <div class="result-divider"></div>
+
+                        <p class="eyebrow">
+                            Estimated daily production
+                        </p>
+
+                        <div class="big-result">
+                            <span id="solar-daily">189.20</span>
+                            <small>kWh</small>
+                        </div>
+
+                        <div class="result-divider"></div>
+
+                        <p class="eyebrow">
+                            Illustrative annual production
+                        </p>
+
+                        <div class="big-result smaller-result">
+                            <span id="solar-annual">69,058</span>
+                            <small>kWh/year</small>
+                        </div>
+
+                        <p>
+                            The performance ratio accounts approximately
+                            for system losses, including inverter losses,
+                            temperature effects and other operational losses.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- BATTERY CALCULATOR -->
+
+        <section class="engineering-section alternate-section"
+            id="battery">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+                    04 / Electrical continuity
+                </p>
+
+                <h2>When the power goes out.</h2>
+
+                <p class="section-intro">
+                    Explore how battery capacity, connected electrical
+                    load, discharge limits and system efficiency
+                    influence the design of a backup power system.
+                </p>
+
+                <div class="simulation-grid">
+
+                    <div class="engineering-card calculator">
+
+                        <h3>Battery backup calculator</h3>
+
+                        <label for="battery-load">
+                            Connected load (kW)
+                        </label>
+
+                        <input type="number" id="battery-load"
+                            min="0" step="0.1" value="5">
+
+                        <label for="backup-hours">
+                            Required backup duration (hours)
+                        </label>
+
+                        <input type="number" id="backup-hours"
+                            min="0" step="0.5" value="4">
+
+                        <label for="battery-voltage">
+                            Nominal battery system voltage
+                        </label>
+
+                        <select id="battery-voltage">
+                            <option value="12">12 V</option>
+                            <option value="24">24 V</option>
+                            <option value="48" selected>48 V</option>
+                            <option value="96">96 V</option>
+                            <option value="192">192 V</option>
+                            <option value="400">400 V</option>
+                        </select>
+
+                        <label for="battery-efficiency">
+                            System efficiency:
+                            <strong id="battery-efficiency-value">
+                                90%
+                            </strong>
+                        </label>
+
+                        <input type="range" id="battery-efficiency"
+                            min="50" max="100" value="90">
+
+                        <label for="battery-dod">
+                            Allowable depth of discharge:
+                            <strong id="battery-dod-value">
+                                80%
+                            </strong>
+                        </label>
+
+                        <input type="range" id="battery-dod"
+                            min="20" max="100" value="80">
+
+                    </div>
+
+                    <div class="engineering-card result-panel">
+
+                        <p class="eyebrow">
+                            Energy required by the load
+                        </p>
+
+                        <div class="big-result">
+                            <span id="load-energy">20.00</span>
+                            <small>kWh</small>
+                        </div>
+
+                        <div class="result-divider"></div>
+
+                        <p class="eyebrow">
+                            Required nominal battery capacity
+                        </p>
+
+                        <div class="big-result">
+                            <span id="battery-energy">27.78</span>
+                            <small>kWh</small>
+                        </div>
+
+                        <div class="result-divider"></div>
+
+                        <p class="eyebrow">
+                            Equivalent battery capacity
+                        </p>
+
+                        <div class="big-result smaller-result">
+                            <span id="battery-ah">578.70</span>
+                            <small>Ah</small>
+                        </div>
+
+                        <p>
+                            Actual battery selection must also consider
+                            battery chemistry, discharge current,
+                            temperature, lifetime and manufacturer
+                            requirements.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <p class="engineering-note">
+                    This calculator provides preliminary educational
+                    estimates. It does not include aging factor,
+                    temperature corrections or detailed battery and
+                    inverter compatibility checks.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERSONAL CONNECTION -->
+
+        <section class="engineering-section">
+
+            <div class="wrap">
+
+                <div class="engineering-card engineering-reflection">
+
+                    <p class="eyebrow">
+                        Connecting knowledge with application
+                    </p>
+
+                    <h2>Why interaction matters.</h2>
+
+                    <p>
+                        Developing these interactive demonstrations
+                        allowed me to approach the course from a
+                        different perspective. Rather than only
+                        presenting equations and theoretical
+                        explanations, I wanted to demonstrate how
+                        changing engineering parameters affects the
+                        operation and performance of a system.
+                    </p>
+
+                    <p>
+                        This also allowed me to combine my programming
+                        background with the electrical engineering
+                        concepts studied throughout EECE 475.
+                    </p>
+
+                    <a href="cinemacity.html" class="button">
+                        Explore the real-world case study →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="wrap">
+
+            <strong>Rawan El Anouti · EECE 475</strong>
+
+            <span>American University of Beirut</span>
+
+            <a href="#">Back to top ↑</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
